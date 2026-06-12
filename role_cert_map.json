@@ -1,0 +1,55 @@
+{
+  "_note": "SYNTHETIC DATA — for demonstration only. No real people, patients, or organizations. Certification codes are fabricated.",
+  "roles": [
+    {
+      "role": "Clinical Nurse",
+      "required_certifications": ["HIPAA-PRIV-101"],
+      "recommended_certifications": ["EHR-EPIC-AMB"]
+    },
+    {
+      "role": "Health IT Analyst",
+      "required_certifications": ["EHR-EPIC-AMB", "HIPAA-PRIV-101"],
+      "recommended_certifications": ["CPHIMS-FND"]
+    },
+    {
+      "role": "Security Analyst",
+      "required_certifications": ["HCISPP-CORE", "HIPAA-PRIV-101"],
+      "recommended_certifications": []
+    },
+    {
+      "role": "Health Informatics Specialist",
+      "required_certifications": ["CPHIMS-FND", "HIPAA-PRIV-101"],
+      "recommended_certifications": ["EHR-EPIC-AMB"]
+    }
+  ],
+  "certifications": [
+    {
+      "id": "HIPAA-PRIV-101",
+      "title": "HIPAA Privacy & Security Fundamentals (Synthetic)",
+      "skills": ["PHI handling", "Minimum necessary rule", "Breach response", "Patient consent"],
+      "recommended_hours": 15,
+      "pass_threshold": 75
+    },
+    {
+      "id": "EHR-EPIC-AMB",
+      "title": "EHR Ambulatory Workflows (Synthetic)",
+      "skills": ["Chart navigation", "Order entry", "Clinical documentation", "Inbasket management"],
+      "recommended_hours": 25,
+      "pass_threshold": 80
+    },
+    {
+      "id": "HCISPP-CORE",
+      "title": "Healthcare Information Security Core (Synthetic)",
+      "skills": ["Risk assessment", "Access controls", "Audit logging", "Incident response"],
+      "recommended_hours": 30,
+      "pass_threshold": 75
+    },
+    {
+      "id": "CPHIMS-FND",
+      "title": "Health Information & Management Systems Foundations (Synthetic)",
+      "skills": ["Systems lifecycle", "Data governance", "Interoperability standards", "Privacy regulation"],
+      "recommended_hours": 28,
+      "pass_threshold": 75
+    }
+  ]
+}

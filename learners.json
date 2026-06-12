@@ -1,0 +1,47 @@
+[
+  {
+    "learner_id": "L-1001",
+    "role": "Clinical Nurse",
+    "certification": "HIPAA-PRIV-101",
+    "practice_score_avg": 64,
+    "hours_studied": 12,
+    "readiness": "Not ready",
+    "team_id": "TEAM-A"
+  },
+  {
+    "learner_id": "L-1002",
+    "role": "Health IT Analyst",
+    "certification": "EHR-EPIC-AMB",
+    "practice_score_avg": 81,
+    "hours_studied": 26,
+    "readiness": "Ready",
+    "team_id": "TEAM-A"
+  },
+  {
+    "learner_id": "L-1003",
+    "role": "Security Analyst",
+    "certification": "HCISPP-CORE",
+    "practice_score_avg": 73,
+    "hours_studied": 19,
+    "readiness": "Borderline",
+    "team_id": "TEAM-B"
+  },
+  {
+    "learner_id": "L-1004",
+    "role": "Clinical Nurse",
+    "certification": "HIPAA-PRIV-101",
+    "practice_score_avg": 88,
+    "hours_studied": 22,
+    "readiness": "Ready",
+    "team_id": "TEAM-B"
+  },
+  {
+    "learner_id": "L-1005",
+    "role": "Health Informatics Specialist",
+    "certification": "CPHIMS-FND",
+    "practice_score_avg": 59,
+    "hours_studied": 9,
+    "readiness": "Not ready",
+    "team_id": "TEAM-A"
+  }
+]

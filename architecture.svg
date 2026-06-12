@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="525" viewBox="0 0 680 525" role="img" font-family="Segoe UI, system-ui, -apple-system, sans-serif">
+<title>CertPath Health architecture</title>
+<desc>A manager request enters the certpath-orchestrator Foundry workflow, where the Curator, Assessment, and Manager Insights agents run in sequence on gpt-4.1-mini, grounding their answers in the Foundry IQ knowledge base before returning a cited team-readiness report.</desc>
+<rect x="0" y="0" width="680" height="525" fill="#ffffff"/>
+
+<rect x="40" y="36" width="300" height="52" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="190" y="58" text-anchor="middle" dominant-baseline="middle" font-size="14" font-weight="500" fill="#2C2C2A">Manager / team lead</text>
+<text x="190" y="76" text-anchor="middle" dominant-baseline="middle" font-size="12" fill="#5F5E5A">"Review TEAM-A readiness"</text>
+
+<line x1="190" y1="88" x2="190" y2="103" stroke="#5F5E5A" stroke-width="1.5"/>
+<polygon points="190,108 184,100 196,100" fill="#5F5E5A"/>
+
+<rect x="40" y="110" width="300" height="280" rx="14" fill="none" stroke="#888780" stroke-width="0.5" stroke-dasharray="5 4"/>
+<text x="190" y="132" text-anchor="middle" dominant-baseline="middle" font-size="14" font-weight="500" fill="#2C2C2A">certpath-orchestrator</text>
+<text x="190" y="150" text-anchor="middle" dominant-baseline="middle" font-size="12" fill="#5F5E5A">sequential · Foundry workflow</text>
+
+<rect x="70" y="166" width="240" height="50" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+<text x="190" y="185" text-anchor="middle" dominant-baseline="middle" font-size="14" font-weight="500" fill="#26215C">Curator agent</text>
+<text x="190" y="203" text-anchor="middle" dominant-baseline="middle" font-size="12" fill="#534AB7">role → required certs</text>
+
+<line x1="190" y1="216" x2="190" y2="231" stroke="#5F5E5A" stroke-width="1.5"/>
+<polygon points="190,236 184,228 196,228" fill="#5F5E5A"/>
+
+<rect x="70" y="240" width="240" height="50" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+<text x="190" y="259" text-anchor="middle" dominant-baseline="middle" font-size="14" font-weight="500" fill="#26215C">Assessment agent</text>
+<text x="190" y="277" text-anchor="middle" dominant-baseline="middle" font-size="12" fill="#534AB7">grounded quiz + readiness</text>
+
+<line x1="190" y1="290" x2="190" y2="305" stroke="#5F5E5A" stroke-width="1.5"/>
+<polygon points="190,310 184,302 196,302" fill="#5F5E5A"/>
+
+<rect x="70" y="314" width="240" height="50" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+<text x="190" y="333" text-anchor="middle" dominant-baseline="middle" font-size="14" font-weight="500" fill="#26215C">Manager Insights</text>
+<text x="190" y="351" text-anchor="middle" dominant-baseline="middle" font-size="12" fill="#534AB7">team readiness + risk</text>
+
+<text x="190" y="378" text-anchor="middle" dominant-baseline="middle" font-size="12" fill="#5F5E5A">all agents · gpt-4.1-mini</text>
+
+<line x1="190" y1="390" x2="190" y2="411" stroke="#5F5E5A" stroke-width="1.5"/>
+<polygon points="190,416 184,408 196,408" fill="#5F5E5A"/>
+
+<rect x="40" y="420" width="300" height="56" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="190" y="442" text-anchor="middle" dominant-baseline="middle" font-size="14" font-weight="500" fill="#2C2C2A">Grounded, cited output</text>
+<text x="190" y="460" text-anchor="middle" dominant-baseline="middle" font-size="12" fill="#5F5E5A">team readiness + recommendations</text>
+
+<rect x="400" y="190" width="220" height="60" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="510" y="212" text-anchor="middle" dominant-baseline="middle" font-size="14" font-weight="500" fill="#04342C">Foundry IQ</text>
+<text x="510" y="230" text-anchor="middle" dominant-baseline="middle" font-size="12" fill="#0F6E56">certpath-kb (AI Search)</text>
+
+<rect x="400" y="290" width="220" height="60" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="510" y="312" text-anchor="middle" dominant-baseline="middle" font-size="14" font-weight="500" fill="#04342C">Synthetic knowledge</text>
+<text x="510" y="330" text-anchor="middle" dominant-baseline="middle" font-size="12" fill="#0F6E56">HIPAA · roles · learners</text>
+
+<line x1="510" y1="290" x2="510" y2="257" stroke="#5F5E5A" stroke-width="1.5"/>
+<polygon points="510,252 504,260 516,260" fill="#5F5E5A"/>
+
+<line x1="340" y1="220" x2="393" y2="220" stroke="#5F5E5A" stroke-width="1.5"/>
+<polygon points="398,220 390,214 390,226" fill="#5F5E5A"/>
+
+<rect x="40" y="490" width="14" height="14" rx="3" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+<text x="60" y="497" dominant-baseline="middle" font-size="12" fill="#5F5E5A">agents (Foundry)</text>
+<rect x="230" y="490" width="14" height="14" rx="3" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="250" y="497" dominant-baseline="middle" font-size="12" fill="#5F5E5A">Foundry IQ &amp; data</text>
+<rect x="440" y="490" width="14" height="14" rx="3" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="460" y="497" dominant-baseline="middle" font-size="12" fill="#5F5E5A">input / output</text>
+</svg>
