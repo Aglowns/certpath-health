@@ -103,7 +103,7 @@ certpath-health/
 ## Author
 
 Prince Aglonoo — UNC Pembroke
-Microsoft Learn: *(add username)*
+Microsoft Learn: *Prince Aglonoo*
 
 ## License
 
